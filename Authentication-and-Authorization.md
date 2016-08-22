@@ -1,0 +1,1 @@
+Dimachem order fulfillment system integrates with eDirectory LDAP for authentication.
