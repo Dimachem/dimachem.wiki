@@ -1,5 +1,6 @@
 
 Environment setup
+* install Git for Win => http://git-scm.com/download/win
 * install Ruby => http://rubyinstaller.org/
 * install Ruby on Rails
 * HttpPlatformHandler
