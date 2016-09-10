@@ -2,11 +2,16 @@
 Environment setup
 
 * install MySQL (server, ODBC connector and workbench => wbcopytables.exe)
+ * configure ODBC connection
+  * Microsoft Access Driver
+  * Name: CHEMFIL1 STATIC
+  * ...
 * install Git for Win => http://git-scm.com/download/win
 * install Ruby => http://rubyinstaller.org/
  * Ruby => C:\Ruby\Ruby23
  * Dev Kit => C:\Ruby\tools
 * check README for "System dependencies"
+* Node.js maybe required
 
 * install HttpPlatformHandler
  * http://download.microsoft.com/download/8/B/1/8B1DDE49-503D-4159-9418-76C4A365B70B/httpPlatformHandler_x86.msi
@@ -24,3 +29,4 @@ Deployment procedure
 * bundle exec rake db:migrate RAILS_ENV=production
 * (initial time) bundle exec rake db:seed RAILS_ENV=production
 * (once) run db\chemfil1\201605211310_New_Product_Progress_Data_migration_data.bat
+* set RAILS_ENV=production& bundle exec rake assets:precompile
