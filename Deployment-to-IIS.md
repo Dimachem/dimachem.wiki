@@ -1,7 +1,7 @@
 
 Environment setup
 
-* install MySQL
+* install MySQL (server, ODBC connector and workbench => wbcopytables.exe)
 * install Git for Win => http://git-scm.com/download/win
 * install Ruby => http://rubyinstaller.org/
 * * Ruby => C:\Ruby\Ruby23
@@ -18,5 +18,9 @@ Environment setup
 Deployment procedure
 
 * change dir to project location
-* * bundle install
-* * rake db:create
+ * bundle install
+ * (inital time) bundle exec rake db:create RAILS_ENV=production
+ * (inital time) bundle exec rake db:create RAILS_ENV=production_sync
+ * bundle exec rake db:migrate RAILS_ENV=production
+ * (initial time) bundle exec rake db:seed RAILS_ENV=production
+ * (once) run db\chemfil1\201605211310_New_Product_Progress_Data_migration_data.bat
