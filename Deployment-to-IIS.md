@@ -18,6 +18,7 @@ Environment setup
  * http://download.microsoft.com/download/0/2/C/02CF3C6A-2ED8-43D3-9779-6376EBB80E8A/httpPlatformHandler_amd64.msi
 * edit web.config file in the same root folder as my Rails app
 * if running in a subdirectory then change /config.ru
+* edit permissions (right click on web app) giving IIS_IUSRS full control
 
 
 Deployment procedure
