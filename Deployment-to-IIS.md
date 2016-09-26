@@ -1,7 +1,7 @@
 
 Environment setup
 
-* install MySQL (server, ODBC connector and workbench => wbcopytables.exe)
+* install MySQL (server, ODBC connector 32bit and workbench 32bit => wbcopytables.exe)
  * configure ODBC connection
   * Microsoft Access Driver
   * Name: CHEMFIL1 A97
@@ -29,5 +29,6 @@ Deployment procedure
 * (inital time) bundle exec rake db:create RAILS_ENV=production_sync
 * bundle exec rake db:migrate RAILS_ENV=production
 * (initial time) bundle exec rake db:seed RAILS_ENV=production
+* update arg_target_password and CHEMFIL1_DEVELOPMENT for environment in .bat
 * (once) run db\chemfil1\201605211310_New_Product_Progress_Data_migration_data.bat
 * set RAILS_ENV=production& bundle exec rake assets:precompile
