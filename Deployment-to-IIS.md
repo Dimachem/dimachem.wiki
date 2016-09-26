@@ -23,7 +23,9 @@ Environment setup
 
 Deployment procedure
 
-* change dir to project location
+* change dir to project location and pull source
+* (initial time) create linked directory
+ *  mklink /d "uploads" "\\VPROD1\data\DATA\MYSQL\uploads"
 * bundle install
 * (inital time) bundle exec rake db:create RAILS_ENV=production
 * (inital time) bundle exec rake db:create RAILS_ENV=production_sync
