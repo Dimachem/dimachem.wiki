@@ -4,7 +4,7 @@ Environment setup
 * install MySQL (server, ODBC connector and workbench => wbcopytables.exe)
  * configure ODBC connection
   * Microsoft Access Driver
-  * Name: CHEMFIL1 STATIC
+  * Name: CHEMFIL1 A97
   * ...
 * install Git for Win => http://git-scm.com/download/win
 * install Ruby => http://rubyinstaller.org/
