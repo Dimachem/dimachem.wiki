@@ -20,6 +20,9 @@ Environment setup
 * if running in a subdirectory then change /config.ru
 * edit permissions (right click on web app) giving IIS_IUSRS full control
 
+* config IIS application pool - Advanced Settings
+ * Start mode: Always Running
+ * Idle Timeout: 240 min (align with Devise setting)
 
 Deployment procedure
 
